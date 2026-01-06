@@ -1,0 +1,84 @@
+body {
+  background: rgba(255, 255, 1, 0.38);
+}
+p {
+  color: rgb(255, 164, 0);
+  font-style: italic;
+
+}
+h1 {
+  font-weight: bold;
+  border-color:#ffa900;
+  border-style:groove;
+  text-shadow: -2px 2px rgb(255, 232, 6);
+  font-style: italic;
+}
+
+h2 {
+  color:rgb(255, 221, 0);
+  text-decoration:underline;
+  font-style: italic;
+}
+
+h3 {
+  font-style: italic;
+  color:rgb(255, 221, 0);
+  border-style:groove;
+  border-color:#ffe200;
+  border-style:groove;
+}
+
+h5 {
+  font-style: italic;
+  color:rgb(255, 221, 0);
+  border-style:groove;
+  border-color:#ffe200;
+  border-style:groove;
+}
+
+li {
+  color:#ffb300;
+  font-style:italic;
+}
+
+a:link{ 
+  color: #ffa900;
+  font-size: 15px; 
+} 
+
+a:visted {
+  color:black;
+  font-size:18px;
+}
+
+}
+a:active {
+  color:black;
+  font-size:20px;
+}
+
+a{
+  border-style: solid; 
+  border-color: #ffa900;
+  background-color: rgba(255, 191, 0, 0.53); 
+}
+
+a:hover{
+  color: #faff00; 
+  font-size: 20px; 
+  font-style: italic;
+  padding: 8px 14px 8px 14px 
+  border-radius: 6px; 
+}
+
+
+img {
+  float:right;
+  width:200px;
+  background-color:rgb(245, 213, 80);
+  border-width:0px
+  border-style:groove;
+  border-radius:100px;
+  height:150px;
+  padding:15px;
+}
